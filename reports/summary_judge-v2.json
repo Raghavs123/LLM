@@ -1,0 +1,507 @@
+{
+ "date": "2026-11-21",
+ "judge": "v2",
+ "meta": {
+  "provider": "local",
+  "small_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "big_model": "Qwen/Qwen2.5-3B-Instruct",
+  "judge_model": "Qwen/Qwen2.5-3B-Instruct",
+  "max_answer_tokens": 384,
+  "python": "3.14.2",
+  "machine": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.23.0",
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "torch_threads": 10
+ },
+ "rows": [
+  {
+   "strategy": "small-only",
+   "n": 40,
+   "correct": 29,
+   "accuracy": 0.725,
+   "easy_correct": "15/20",
+   "hard_correct": "14/20",
+   "avg_latency_s": 6.32,
+   "median_latency_s": 5.16,
+   "sent_to_big": 0,
+   "big_share": 0.0,
+   "avg_route_s": 0.0,
+   "cost_usd_assumed": 0.0026,
+   "unparsed_verdicts": 0,
+   "cut_off_answers": 0,
+   "reviewer_correct": 29
+  },
+  {
+   "strategy": "big-only",
+   "n": 40,
+   "correct": 35,
+   "accuracy": 0.875,
+   "easy_correct": "18/20",
+   "hard_correct": "17/20",
+   "avg_latency_s": 17.15,
+   "median_latency_s": 15.75,
+   "sent_to_big": 40,
+   "big_share": 1.0,
+   "avg_route_s": 0.0,
+   "cost_usd_assumed": 0.0474,
+   "unparsed_verdicts": 0,
+   "cut_off_answers": 0,
+   "reviewer_correct": 32
+  },
+  {
+   "strategy": "router-v1",
+   "n": 40,
+   "correct": 32,
+   "accuracy": 0.8,
+   "easy_correct": "16/20",
+   "hard_correct": "16/20",
+   "avg_latency_s": 16.07,
+   "median_latency_s": 14.17,
+   "sent_to_big": 29,
+   "big_share": 0.725,
+   "avg_route_s": 1.639,
+   "cost_usd_assumed": 0.03762,
+   "unparsed_verdicts": 0,
+   "cut_off_answers": 0,
+   "reviewer_correct": 32
+  },
+  {
+   "strategy": "router-v2",
+   "n": 40,
+   "correct": 31,
+   "accuracy": 0.775,
+   "easy_correct": "15/20",
+   "hard_correct": "16/20",
+   "avg_latency_s": 15.66,
+   "median_latency_s": 12.73,
+   "sent_to_big": 14,
+   "big_share": 0.35,
+   "avg_route_s": 4.915,
+   "cost_usd_assumed": 0.02272,
+   "unparsed_verdicts": 0,
+   "cut_off_answers": 0,
+   "reviewer_correct": 31
+  },
+  {
+   "strategy": "router-rules",
+   "n": 40,
+   "correct": 33,
+   "accuracy": 0.825,
+   "easy_correct": "16/20",
+   "hard_correct": "17/20",
+   "avg_latency_s": 16.86,
+   "median_latency_s": 15.94,
+   "sent_to_big": 33,
+   "big_share": 0.825,
+   "avg_route_s": 1.104,
+   "cost_usd_assumed": 0.04296,
+   "unparsed_verdicts": 0,
+   "cut_off_answers": 0,
+   "reviewer_correct": 32
+  }
+ ],
+ "oracle": {
+  "strategy": "oracle (upper bound)",
+  "n": 40,
+  "correct": 38,
+  "accuracy": 0.95,
+  "easy_correct": "19/20",
+  "hard_correct": "19/20",
+  "avg_latency_s": 8.78,
+  "median_latency_s": 7.75,
+  "sent_to_big": 9,
+  "big_share": 0.225,
+  "avg_route_s": 0.0,
+  "cost_usd_assumed": 0.0129,
+  "unparsed_verdicts": 0,
+  "cut_off_answers": 0,
+  "reviewer_correct": null,
+  "note": "both right 26, only small right 3, needs big 9"
+ },
+ "oracle_reviewer": {
+  "strategy": "oracle (reviewer labels)",
+  "n": 40,
+  "correct": 35,
+  "accuracy": 0.875,
+  "easy_correct": "19/20",
+  "hard_correct": "16/20",
+  "avg_latency_s": 7.83,
+  "median_latency_s": 5.76,
+  "sent_to_big": 6,
+  "big_share": 0.15,
+  "avg_route_s": 0.0,
+  "cost_usd_assumed": 0.0114,
+  "unparsed_verdicts": 0,
+  "cut_off_answers": 0
+ },
+ "routers": {
+  "router-v1": {
+   "confusion": {
+    "easy->small": 7,
+    "easy->big": 13,
+    "hard->small": 4,
+    "hard->big": 16
+   },
+   "rule_decided": 0,
+   "misroutes": [
+    {
+     "id": "e01",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is the capital of Australia?"
+    },
+    {
+     "id": "e03",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Who wrote the play Romeo and Juliet?"
+    },
+    {
+     "id": "e05",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Which planet is known as the Red Planet?"
+    },
+    {
+     "id": "e06",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is the largest ocean on Earth?"
+    },
+    {
+     "id": "e07",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "In which year did the Second World War end?"
+    },
+    {
+     "id": "e08",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "How many sides does a hexagon have?"
+    },
+    {
+     "id": "e11",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is a prime number?"
+    },
+    {
+     "id": "e15",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Rewrite in the passive voice: \"The chef cooked the meal.\""
+    },
+    {
+     "id": "e16",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Make this sentence more formal: \"Hey, can you send me the file ASAP?\""
+    },
+    {
+     "id": "e17",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Correct the grammar: \"She don't like apples.\""
+    },
+    {
+     "id": "e18",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "Hommage.",
+     "question": "Translate into French: \"Good morning.\""
+    },
+    {
+     "id": "e19",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Give one antonym of the word \"generous\"."
+    },
+    {
+     "id": "e20",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Turn this statement into a yes/no question: \"The train leaves at 6 pm.\""
+    },
+    {
+     "id": "h08",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "Solve for x: 3(x - 4) + 2 = 2x + 5."
+    },
+    {
+     "id": "h09",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "What does this Python code print?\n\nprint(sum(i * i for i in range(1, 6) if i % 2))"
+    },
+    {
+     "id": "h11",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "What does this Python code print, and why?\n\nx = [1, 2, 3]\ny = x\ny.append(4)\nprint(len(x))"
+    },
+    {
+     "id": "h13",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "Write an SQL query that returns the names of employees whose salary is above the average salary, using the table employees(name, salary)."
+    }
+   ]
+  },
+  "router-v2": {
+   "confusion": {
+    "easy->small": 16,
+    "easy->big": 4,
+    "hard->small": 10,
+    "hard->big": 10
+   },
+   "rule_decided": 0,
+   "misroutes": [
+    {
+     "id": "e01",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is the capital of Australia?"
+    },
+    {
+     "id": "e16",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "Hard",
+     "question": "Make this sentence more formal: \"Hey, can you send me the file ASAP?\""
+    },
+    {
+     "id": "e18",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Translate into French: \"Good morning.\""
+    },
+    {
+     "id": "e20",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Turn this statement into a yes/no question: \"The train leaves at 6 pm.\""
+    },
+    {
+     "id": "h01",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "A shop sells pens at 3 for $2. How much do 18 pens cost? Show the steps."
+    },
+    {
+     "id": "h02",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "A train travels 120 km in 1.5 hours and then 180 km in 2.5 hours. What is its average speed for the whole trip in km/h?"
+    },
+    {
+     "id": "h04",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "A rectangle's length is 3 times its width, and its perimeter is 64 cm. What is its area?"
+    },
+    {
+     "id": "h05",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "If 5 machines make 5 widgets in 5 minutes, how many minutes do 100 machines need to make 100 widgets?"
+    },
+    {
+     "id": "h07",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "In how many different ways can a committee of 3 people be chosen from 10 people?"
+    },
+    {
+     "id": "h08",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "Solve for x: 3(x - 4) + 2 = 2x + 5."
+    },
+    {
+     "id": "h09",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "What does this Python code print?\n\nprint(sum(i * i for i in range(1, 6) if i % 2))"
+    },
+    {
+     "id": "h11",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "What does this Python code print, and why?\n\nx = [1, 2, 3]\ny = x\ny.append(4)\nprint(len(x))"
+    },
+    {
+     "id": "h13",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "Write an SQL query that returns the names of employees whose salary is above the average salary, using the table employees(name, salary)."
+    },
+    {
+     "id": "h19",
+     "level": "hard",
+     "sent_to": "small",
+     "classifier_said": "EASY",
+     "question": "Explain why the sky is blue."
+    }
+   ]
+  },
+  "router-rules": {
+   "confusion": {
+    "easy->small": 7,
+    "easy->big": 13,
+    "hard->small": 0,
+    "hard->big": 20
+   },
+   "rule_decided": 13,
+   "misroutes": [
+    {
+     "id": "e01",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is the capital of Australia?"
+    },
+    {
+     "id": "e03",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Who wrote the play Romeo and Juliet?"
+    },
+    {
+     "id": "e05",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Which planet is known as the Red Planet?"
+    },
+    {
+     "id": "e06",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is the largest ocean on Earth?"
+    },
+    {
+     "id": "e07",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "In which year did the Second World War end?"
+    },
+    {
+     "id": "e08",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "How many sides does a hexagon have?"
+    },
+    {
+     "id": "e11",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "What is a prime number?"
+    },
+    {
+     "id": "e15",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Rewrite in the passive voice: \"The chef cooked the meal.\""
+    },
+    {
+     "id": "e16",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Make this sentence more formal: \"Hey, can you send me the file ASAP?\""
+    },
+    {
+     "id": "e17",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Correct the grammar: \"She don't like apples.\""
+    },
+    {
+     "id": "e18",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "Hommage.",
+     "question": "Translate into French: \"Good morning.\""
+    },
+    {
+     "id": "e19",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Give one antonym of the word \"generous\"."
+    },
+    {
+     "id": "e20",
+     "level": "easy",
+     "sent_to": "big",
+     "classifier_said": "HARD",
+     "question": "Turn this statement into a yes/no question: \"The train leaves at 6 pm.\""
+    }
+   ]
+  }
+ },
+ "judge_agreement": {
+  "judge": "v2",
+  "compared": 80,
+  "agree": 65,
+  "agreement": 0.8125,
+  "too_lenient": [
+   "Qwen/Qwen2.5-0.5B-Instruct::e19",
+   "Qwen/Qwen2.5-0.5B-Instruct::h05",
+   "Qwen/Qwen2.5-0.5B-Instruct::h06",
+   "Qwen/Qwen2.5-0.5B-Instruct::h14",
+   "Qwen/Qwen2.5-0.5B-Instruct::h16",
+   "Qwen/Qwen2.5-3B-Instruct::h03",
+   "Qwen/Qwen2.5-3B-Instruct::h07",
+   "Qwen/Qwen2.5-3B-Instruct::h11",
+   "Qwen/Qwen2.5-3B-Instruct::h14"
+  ],
+  "too_strict": [
+   "Qwen/Qwen2.5-0.5B-Instruct::e02",
+   "Qwen/Qwen2.5-0.5B-Instruct::e04",
+   "Qwen/Qwen2.5-0.5B-Instruct::e06",
+   "Qwen/Qwen2.5-0.5B-Instruct::e08",
+   "Qwen/Qwen2.5-0.5B-Instruct::e20",
+   "Qwen/Qwen2.5-3B-Instruct::h05"
+  ]
+ }
+}

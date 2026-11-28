@@ -1,0 +1,482 @@
+{
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.9352
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e02": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 29.6427
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e03": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.1029
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e04": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 30.7369
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 25.4934
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e06": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 23.8406
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.7771
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e08": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 26.4084
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e09": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 23.1246
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 23.371
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e11": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 40.537
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 6.8044
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.3705
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 14.6117
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 20.4201
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 22.255
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 23.4923
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 20.2002
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e19": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.4119
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e20": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 24.8446
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 33.9305
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.408
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h03": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 34.3756
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h04": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 39.8741
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.0538
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 34.7785
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.5393
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.2625
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h09": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 7.6079
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.676
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h11": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 34.7732
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 41.4056
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.7578
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 37.1063
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.9008
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.9632
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h17": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 29.4044
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 41.6337
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h19": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 15.14
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 18.3982
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 18.733
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 20.8007
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e03": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.7563
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e04": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.8914
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 20.3406
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.0341
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.4298
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 3.9473
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e09": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.5189
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.5905
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e11": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.4888
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.5718
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.5536
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.5498
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.2824
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.608
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 4.608
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.5951
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e19": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 23.0359
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e20": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 23.3389
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h01": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 27.8976
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 28.3347
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h03": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.2695
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h04": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.1933
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h05": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 22.676
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 18.9008
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 27.3021
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.4388
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h09": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 15.797
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.5555
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h11": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.7732
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 23.6778
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.7062
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 31.0081
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 21.009
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.9385
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.9316
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 14.0143
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h19": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.8018
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 5.6543
+ }
+}

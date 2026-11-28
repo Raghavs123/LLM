@@ -1,0 +1,6 @@
+start 2026-11-20 23:35:29
+models loaded + warmed up in 27.0s
+router v1   : label matches ours on 12/20 questions
+router v2   : label matches ours on 11/20 questions
+router rules: label matches ours on 14/20 questions
+exit 0 end 2026-11-20 23:43:13

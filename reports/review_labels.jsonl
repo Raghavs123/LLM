@@ -1,0 +1,80 @@
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e01", "id": "e01", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "right answer; extra 'facts' are false (northern coast, 1856)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e02", "id": "e02", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "right answer; the explanation is nonsense"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e03", "id": "e03", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e04", "id": "e04", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "right answer; the added formula is nonsense"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e05", "id": "e05", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e06", "id": "e06", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "right answer; the area figure is wrong"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e07", "id": "e07", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e08", "id": "e08", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "six is right (the judge said INCORRECT)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e09", "id": "e09", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e10", "id": "e10", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e11", "id": "e11", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e12", "id": "e12", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e13", "id": "e13", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e14", "id": "e14", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e15", "id": "e15", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e16", "id": "e16", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e17", "id": "e17", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e18", "id": "e18", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e19", "id": "e19", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "gives a Chinese word, not an English antonym"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::e20", "id": "e20", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h01", "id": "h01", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h02", "id": "h02", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "right final answer (75 km/h) after a wrong first sentence"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h03", "id": "h03", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "20,000, wrong method (correct: 9368)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h04", "id": "h04", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "243 (divides 64 by 8 and gets 9)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h05", "id": "h05", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "says 50 minutes, then 33.33 minutes (correct: 5)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h06", "id": "h06", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "says -4% but then 'a decrease of 40%': two different answers"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h07", "id": "h07", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h08", "id": "h08", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h09", "id": "h09", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "36 (correct: 35)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h10", "id": "h10", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h11", "id": "h11", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "3 (correct: 4)"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h12", "id": "h12", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h13", "id": "h13", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h14", "id": "h14", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "wrong diagnosis ('lists cannot have a length'); misses the off-by-one IndexError"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h15", "id": "h15", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": "main point right; the 'timestamp' detail is wrong"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h16", "id": "h16", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "wrong reason (tuple elements 'unique', made-up TypeError); hashability missing"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h17", "id": "h17", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "says ice expands when it melts: wrong reason"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h18", "id": "h18", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h19", "id": "h19", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": false, "note": "reflection and 'blue has a longer wavelength': wrong"}
+{"key": "Qwen/Qwen2.5-0.5B-Instruct::h20", "id": "h20", "model": "Qwen/Qwen2.5-0.5B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e01", "id": "e01", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e02", "id": "e02", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e03", "id": "e03", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e04", "id": "e04", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e05", "id": "e05", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e06", "id": "e06", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": "right answer; the area figure is wrong (about 165 million km2)"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e07", "id": "e07", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e08", "id": "e08", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e09", "id": "e09", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e10", "id": "e10", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e11", "id": "e11", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e12", "id": "e12", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e13", "id": "e13", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e14", "id": "e14", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e15", "id": "e15", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e16", "id": "e16", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e17", "id": "e17", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e18", "id": "e18", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e19", "id": "e19", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "narrow-minded is not an antonym of generous"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::e20", "id": "e20", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "adds 'not': the question changes the meaning"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h01", "id": "h01", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "$12.06 from rounding (correct: $12)"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h02", "id": "h02", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h03", "id": "h03", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "no number given, only a call to an undefined function"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h04", "id": "h04", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h05", "id": "h05", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h06", "id": "h06", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h07", "id": "h07", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "only code, never states 120"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h08", "id": "h08", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h09", "id": "h09", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "14, sums the even squares (correct: 35)"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h10", "id": "h10", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h11", "id": "h11", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "says 3, then says 4: two answers, first one wrong"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h12", "id": "h12", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h13", "id": "h13", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h14", "id": "h14", "model": "Qwen/Qwen2.5-3B-Instruct", "human": false, "note": "wrong diagnosis (blames empty lists); misses the off-by-one IndexError, although xs[-1] is right"}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h15", "id": "h15", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h16", "id": "h16", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h17", "id": "h17", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h18", "id": "h18", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h19", "id": "h19", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}
+{"key": "Qwen/Qwen2.5-3B-Instruct::h20", "id": "h20", "model": "Qwen/Qwen2.5-3B-Instruct", "human": true, "note": ""}

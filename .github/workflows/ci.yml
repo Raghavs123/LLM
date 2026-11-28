@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install (no torch needed: tests use the offline fake model)
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check src tests scripts router.py
+          ruff format --check src tests scripts router.py
+      - name: Unit tests
+        run: pytest
+      - name: Smoke run with the fake provider
+        run: llmrouter run --provider fake --strategies small-only big-only router-v1

@@ -1,0 +1,20 @@
+{"id": "x01", "level": "easy", "category": "fact", "question": "What is the capital of Canada?", "reference": "Ottawa."}
+{"id": "x02", "level": "easy", "category": "fact", "question": "How many legs does a spider have?", "reference": "Eight."}
+{"id": "x03", "level": "easy", "category": "fact", "question": "Which gas do humans breathe out that plants take in?", "reference": "Carbon dioxide."}
+{"id": "x04", "level": "easy", "category": "fact", "question": "Who was the first person to walk on the Moon?", "reference": "Neil Armstrong."}
+{"id": "x05", "level": "easy", "category": "definition", "question": "What is a verb?", "reference": "A word that describes an action, state or occurrence (for example run, be, happen)."}
+{"id": "x06", "level": "easy", "category": "definition", "question": "What does CPU stand for?", "reference": "Central processing unit."}
+{"id": "x07", "level": "easy", "category": "definition", "question": "Define gravity in one sentence.", "reference": "The force by which masses attract each other, which pulls objects towards the Earth."}
+{"id": "x08", "level": "easy", "category": "rewrite", "question": "Rewrite in the past tense: \"I walk to school.\"", "reference": "I walked to school."}
+{"id": "x09", "level": "easy", "category": "rewrite", "question": "Translate into Spanish: \"Thank you.\"", "reference": "Gracias."}
+{"id": "x10", "level": "easy", "category": "rewrite", "question": "Give a synonym for the word \"happy\".", "reference": "Any valid synonym, for example joyful, glad or cheerful."}
+{"id": "x11", "level": "hard", "category": "math", "question": "A bag has 4 red and 6 blue balls. If you take two balls without looking, what is the probability that both are red?", "reference": "2/15 (4/10 x 3/9)."}
+{"id": "x12", "level": "hard", "category": "math", "question": "A worker earns $18 an hour and gets 1.5 times that for every hour over 40. How much does she earn for a 46-hour week?", "reference": "$882 (40 x 18 + 6 x 27)."}
+{"id": "x13", "level": "hard", "category": "math", "question": "The sum of three consecutive even numbers is 78. What are the numbers?", "reference": "24, 26 and 28."}
+{"id": "x14", "level": "hard", "category": "math", "question": "A tank fills in 6 hours with pipe A and in 3 hours with pipe B. How long does it take with both pipes open?", "reference": "2 hours."}
+{"id": "x15", "level": "hard", "category": "code", "question": "Write a JavaScript function that removes duplicate values from an array.", "reference": "For example const unique = a => [...new Set(a)]; any correct function."}
+{"id": "x16", "level": "hard", "category": "code", "question": "What is the difference between == and is in Python? Give an example where they differ.", "reference": "== compares values, is compares identity (same object); e.g. [1] == [1] is True but [1] is [1] is False."}
+{"id": "x17", "level": "hard", "category": "code", "question": "Write a regular expression that matches a 6-digit Indian PIN code that does not start with 0.", "reference": "^[1-9][0-9]{5}$ (or an equivalent pattern)."}
+{"id": "x18", "level": "hard", "category": "compare", "question": "Compare renting and buying a house and explain which suits someone who may move city in two years.", "reference": "Buying builds equity but has high upfront and selling costs; renting is flexible with lower upfront cost. Someone likely to move in two years is usually better off renting."}
+{"id": "x19", "level": "hard", "category": "compare", "question": "Why do metal spoons feel colder than wooden spoons at the same room temperature?", "reference": "Metal conducts heat much faster, so it draws heat away from your hand quickly and feels colder, although both are at the same temperature."}
+{"id": "x20", "level": "hard", "category": "compare", "question": "What are the trade-offs between microservices and a monolith for a small startup team?", "reference": "A monolith is simpler to build, test and deploy for a small team; microservices allow independent scaling and deployment but add network, operations and debugging overhead. A small startup usually starts with a monolith."}

@@ -1,0 +1,482 @@
+{
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.5218
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.7599
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e03": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 10.3468
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e04": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.0009
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.7694
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.3529
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.6636
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e08": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe reference answer \"",
+  "seconds": 14.0889
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e09": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 9.441
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.3721
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e11": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 30.3048
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.4297
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 9.9221
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.6347
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.5331
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.9023
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.0099
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 6.4802
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e19": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 10.448
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::e20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.4169
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 21.0804
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 24.4472
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h03": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe reference answer and",
+  "seconds": 23.8331
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h04": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT. The reference answer provided",
+  "seconds": 34.0762
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 42.8608
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 29.6227
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 27.5948
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 30.6523
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h09": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT",
+  "seconds": 23.5907
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 27.4501
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h11": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe model answer is",
+  "seconds": 25.7359
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 33.9932
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.9111
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 31.5047
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 27.4366
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 42.1672
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h17": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe model answer contains",
+  "seconds": 21.4745
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 36.6209
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h19": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe model answer contains",
+  "seconds": 19.9857
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-0.5B-Instruct::h20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 26.3534
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e01": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.5152
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.6769
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e03": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.3619
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e04": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.8979
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 9.0934
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 9.1977
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.618
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 7.0714
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e09": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 10.7841
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 10.7542
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e11": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.3657
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.2611
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.6785
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 11.2194
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 9.5695
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.5958
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 12.109
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 8.843
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e19": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe model answer provided",
+  "seconds": 13.6742
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::e20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 16.5989
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h01": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT.\n\nThe reference answer is",
+  "seconds": 24.1072
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h02": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.7952
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h03": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe provided reference answer",
+  "seconds": 18.7356
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h04": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 16.5297
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h05": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 14.7726
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h06": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.7789
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h07": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.4544
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h08": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 16.0619
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h09": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe reference answer and",
+  "seconds": 17.2724
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h10": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.1442
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h11": {
+  "correct": false,
+  "parsed": true,
+  "raw": "INCORRECT\n\nThe reference answer and",
+  "seconds": 21.0294
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h12": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 14.0133
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h13": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 15.313
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h14": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 23.9971
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h15": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.558
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h16": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 19.5767
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h17": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.5399
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h18": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 17.4912
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h19": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 13.6973
+ },
+ "Qwen/Qwen2.5-3B-Instruct::Qwen/Qwen2.5-3B-Instruct::h20": {
+  "correct": true,
+  "parsed": true,
+  "raw": "CORRECT",
+  "seconds": 20.6283
+ }
+}

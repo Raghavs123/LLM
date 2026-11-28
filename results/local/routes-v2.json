@@ -1,0 +1,362 @@
+{
+ "Qwen/Qwen2.5-0.5B-Instruct::e01": {
+  "input_tokens": 254,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.4683
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e02": {
+  "input_tokens": 255,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.3577
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e03": {
+  "input_tokens": 255,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.3364
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e04": {
+  "input_tokens": 261,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.9879
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e05": {
+  "input_tokens": 256,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.7348
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e06": {
+  "input_tokens": 255,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.799
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e07": {
+  "input_tokens": 257,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.81
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e08": {
+  "input_tokens": 256,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.6302
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e09": {
+  "input_tokens": 256,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 8.5823
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e10": {
+  "input_tokens": 253,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.4961
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e11": {
+  "input_tokens": 253,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 5.6259
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e12": {
+  "input_tokens": 260,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.5732
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e13": {
+  "input_tokens": 257,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.5583
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e14": {
+  "input_tokens": 252,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.5726
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e15": {
+  "input_tokens": 260,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.7097
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e16": {
+  "input_tokens": 264,
+  "label": "HARD",
+  "output_tokens": 2,
+  "raw": "Hard",
+  "role": "big",
+  "rule": false,
+  "seconds": 5.6333
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e17": {
+  "input_tokens": 258,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 5.1613
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e18": {
+  "input_tokens": 255,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.4824
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e19": {
+  "input_tokens": 258,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.6126
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::e20": {
+  "input_tokens": 265,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.5483
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h01": {
+  "input_tokens": 271,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.6229
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h02": {
+  "input_tokens": 288,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.9013
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h03": {
+  "input_tokens": 276,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.7641
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h04": {
+  "input_tokens": 272,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 6.1101
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h05": {
+  "input_tokens": 278,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.8961
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h06": {
+  "input_tokens": 274,
+  "label": "HARD",
+  "output_tokens": 2,
+  "raw": "Hard",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.6874
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h07": {
+  "input_tokens": 267,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.7478
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h08": {
+  "input_tokens": 269,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.8426
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h09": {
+  "input_tokens": 275,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 5.0022
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h10": {
+  "input_tokens": 269,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.8586
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h11": {
+  "input_tokens": 281,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 5.0703
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h12": {
+  "input_tokens": 266,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.7823
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h13": {
+  "input_tokens": 273,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.8102
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h14": {
+  "input_tokens": 280,
+  "label": "HARD",
+  "output_tokens": 2,
+  "raw": "Hard",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.9366
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h15": {
+  "input_tokens": 259,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.6881
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h16": {
+  "input_tokens": 271,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 5.0344
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h17": {
+  "input_tokens": 259,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.4757
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h18": {
+  "input_tokens": 267,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 4.8759
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h19": {
+  "input_tokens": 254,
+  "label": "EASY",
+  "output_tokens": 3,
+  "raw": "EASY",
+  "role": "small",
+  "rule": false,
+  "seconds": 4.6133
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct::h20": {
+  "input_tokens": 274,
+  "label": "HARD",
+  "output_tokens": 3,
+  "raw": "HARD",
+  "role": "big",
+  "rule": false,
+  "seconds": 5.1841
+ }
+}

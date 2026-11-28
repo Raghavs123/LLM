@@ -1,0 +1,9 @@
+$ llmrouter ask "What is the capital of Japan?"
+route : HARD -> big model (Qwen/Qwen2.5-3B-Instruct)  [classifier said 'HARD', 7.85s]
+answer: Tokyo is the capital of Japan.
+time  : 33.12s total (7.85s routing + 25.27s answer, 9 tokens)
+
+$ llmrouter ask "A box holds 12 eggs. How many boxes do 150 eggs need?"
+route : HARD -> big model (Qwen/Qwen2.5-3B-Instruct)  [classifier said 'HARD', 7.70s]
+answer: To find out how many boxes are needed, divide the total number of eggs by the number of eggs each box can hold: 150 ÷ 12 = 12.5. Since you can't have half a box, you'll need 13 boxes. Answer: 13 boxes.
+time  : 91.32s total (7.70s routing + 83.62s answer, 66 tokens)

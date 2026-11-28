@@ -1,0 +1,1002 @@
+{
+ "e01": {
+  "answer_s": 4.0793,
+  "answer_tokens": [
+   55,
+   72
+  ],
+  "category": "fact",
+  "correct": true,
+  "finish": "stop",
+  "id": "e01",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 4.0793,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e02": {
+  "answer_s": 4.0088,
+  "answer_tokens": [
+   56,
+   59
+  ],
+  "category": "fact",
+  "correct": false,
+  "finish": "stop",
+  "id": "e02",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 4.0088,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e03": {
+  "answer_s": 2.8123,
+  "answer_tokens": [
+   56,
+   47
+  ],
+  "category": "fact",
+  "correct": true,
+  "finish": "stop",
+  "id": "e03",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 2.8123,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e04": {
+  "answer_s": 3.2699,
+  "answer_tokens": [
+   62,
+   57
+  ],
+  "category": "fact",
+  "correct": false,
+  "finish": "stop",
+  "id": "e04",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 3.2699,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e05": {
+  "answer_s": 2.2742,
+  "answer_tokens": [
+   57,
+   34
+  ],
+  "category": "fact",
+  "correct": true,
+  "finish": "stop",
+  "id": "e05",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 2.2742,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e06": {
+  "answer_s": 4.0755,
+  "answer_tokens": [
+   56,
+   78
+  ],
+  "category": "fact",
+  "correct": false,
+  "finish": "stop",
+  "id": "e06",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 4.0755,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e07": {
+  "answer_s": 3.3358,
+  "answer_tokens": [
+   58,
+   58
+  ],
+  "category": "fact",
+  "correct": true,
+  "finish": "stop",
+  "id": "e07",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 3.3358,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e08": {
+  "answer_s": 4.0905,
+  "answer_tokens": [
+   57,
+   75
+  ],
+  "category": "fact",
+  "correct": false,
+  "finish": "stop",
+  "id": "e08",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 4.0905,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e09": {
+  "answer_s": 1.6596,
+  "answer_tokens": [
+   57,
+   20
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e09",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.6596,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e10": {
+  "answer_s": 1.9367,
+  "answer_tokens": [
+   54,
+   26
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e10",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.9367,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e11": {
+  "answer_s": 11.0645,
+  "answer_tokens": [
+   54,
+   243
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e11",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 11.0645,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e12": {
+  "answer_s": 3.3224,
+  "answer_tokens": [
+   61,
+   56
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e12",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 3.3224,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e13": {
+  "answer_s": 2.1728,
+  "answer_tokens": [
+   58,
+   30
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e13",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 2.1728,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e14": {
+  "answer_s": 3.7489,
+  "answer_tokens": [
+   53,
+   73
+  ],
+  "category": "definition",
+  "correct": true,
+  "finish": "stop",
+  "id": "e14",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 3.7489,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e15": {
+  "answer_s": 1.3453,
+  "answer_tokens": [
+   62,
+   9
+  ],
+  "category": "rewrite",
+  "correct": true,
+  "finish": "stop",
+  "id": "e15",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.3453,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e16": {
+  "answer_s": 1.3102,
+  "answer_tokens": [
+   65,
+   9
+  ],
+  "category": "rewrite",
+  "correct": true,
+  "finish": "stop",
+  "id": "e16",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.3102,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e17": {
+  "answer_s": 1.0767,
+  "answer_tokens": [
+   59,
+   7
+  ],
+  "category": "rewrite",
+  "correct": true,
+  "finish": "stop",
+  "id": "e17",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.0767,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e18": {
+  "answer_s": 1.0036,
+  "answer_tokens": [
+   56,
+   4
+  ],
+  "category": "rewrite",
+  "correct": true,
+  "finish": "stop",
+  "id": "e18",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 1.0036,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e19": {
+  "answer_s": 2.3811,
+  "answer_tokens": [
+   59,
+   32
+  ],
+  "category": "rewrite",
+  "correct": true,
+  "finish": "stop",
+  "id": "e19",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 2.3811,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "e20": {
+  "answer_s": 1.5601,
+  "answer_tokens": [
+   66,
+   13
+  ],
+  "category": "rewrite",
+  "correct": false,
+  "finish": "stop",
+  "id": "e20",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 1.5601,
+  "level": "easy",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h01": {
+  "answer_s": 6.776,
+  "answer_tokens": [
+   72,
+   138
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h01",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 6.776,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h02": {
+  "answer_s": 8.2087,
+  "answer_tokens": [
+   89,
+   163
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h02",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 8.2087,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h03": {
+  "answer_s": 7.3256,
+  "answer_tokens": [
+   77,
+   146
+  ],
+  "category": "math",
+  "correct": false,
+  "finish": "stop",
+  "id": "h03",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 7.3256,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h04": {
+  "answer_s": 10.6554,
+  "answer_tokens": [
+   73,
+   209
+  ],
+  "category": "math",
+  "correct": false,
+  "finish": "stop",
+  "id": "h04",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 10.6554,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h05": {
+  "answer_s": 17.6645,
+  "answer_tokens": [
+   79,
+   310
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h05",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 17.6645,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h06": {
+  "answer_s": 9.8918,
+  "answer_tokens": [
+   75,
+   180
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h06",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 9.8918,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h07": {
+  "answer_s": 9.8197,
+  "answer_tokens": [
+   68,
+   178
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h07",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 9.8197,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h08": {
+  "answer_s": 11.4303,
+  "answer_tokens": [
+   71,
+   221
+  ],
+  "category": "math",
+  "correct": true,
+  "finish": "stop",
+  "id": "h08",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 11.4303,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h09": {
+  "answer_s": 7.3913,
+  "answer_tokens": [
+   76,
+   141
+  ],
+  "category": "code",
+  "correct": false,
+  "finish": "stop",
+  "id": "h09",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 7.3913,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h10": {
+  "answer_s": 8.9828,
+  "answer_tokens": [
+   70,
+   174
+  ],
+  "category": "code",
+  "correct": true,
+  "finish": "stop",
+  "id": "h10",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 8.9828,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h11": {
+  "answer_s": 7.994,
+  "answer_tokens": [
+   82,
+   161
+  ],
+  "category": "code",
+  "correct": false,
+  "finish": "stop",
+  "id": "h11",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 7.994,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h12": {
+  "answer_s": 12.9045,
+  "answer_tokens": [
+   67,
+   287
+  ],
+  "category": "code",
+  "correct": true,
+  "finish": "stop",
+  "id": "h12",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 12.9045,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h13": {
+  "answer_s": 4.7388,
+  "answer_tokens": [
+   74,
+   86
+  ],
+  "category": "code",
+  "correct": true,
+  "finish": "stop",
+  "id": "h13",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 4.7388,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h14": {
+  "answer_s": 10.863,
+  "answer_tokens": [
+   81,
+   204
+  ],
+  "category": "code",
+  "correct": true,
+  "finish": "stop",
+  "id": "h14",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 10.863,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h15": {
+  "answer_s": 8.3513,
+  "answer_tokens": [
+   60,
+   166
+  ],
+  "category": "compare",
+  "correct": true,
+  "finish": "stop",
+  "id": "h15",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 8.3513,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h16": {
+  "answer_s": 17.662,
+  "answer_tokens": [
+   72,
+   297
+  ],
+  "category": "compare",
+  "correct": true,
+  "finish": "stop",
+  "id": "h16",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 17.662,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h17": {
+  "answer_s": 5.7173,
+  "answer_tokens": [
+   60,
+   104
+  ],
+  "category": "compare",
+  "correct": false,
+  "finish": "stop",
+  "id": "h17",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 5.7173,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h18": {
+  "answer_s": 13.1553,
+  "answer_tokens": [
+   68,
+   278
+  ],
+  "category": "compare",
+  "correct": true,
+  "finish": "stop",
+  "id": "h18",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 13.1553,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h19": {
+  "answer_s": 5.5802,
+  "answer_tokens": [
+   56,
+   105
+  ],
+  "category": "compare",
+  "correct": false,
+  "finish": "stop",
+  "id": "h19",
+  "judge_parsed": true,
+  "judge_raw": "INCORRECT",
+  "label": "-",
+  "latency_s": 5.5802,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ },
+ "h20": {
+  "answer_s": 7.1247,
+  "answer_tokens": [
+   75,
+   135
+  ],
+  "category": "compare",
+  "correct": true,
+  "finish": "stop",
+  "id": "h20",
+  "judge_parsed": true,
+  "judge_raw": "CORRECT",
+  "label": "-",
+  "latency_s": 7.1247,
+  "level": "hard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "role": "small",
+  "route_raw": "",
+  "route_s": 0.0,
+  "route_tokens": [
+   0,
+   0
+  ],
+  "rule": false
+ }
+}

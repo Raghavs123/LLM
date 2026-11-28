@@ -1,0 +1,212 @@
+start 2026-11-20 22:48:06
+models loaded + warmed up in 21.3s
+[small-only] judge v1: 0/40 already done
+  answer small e01    4.08s  72 tokens
+  judge  v1   e01  small -> 'CORRECT'
+  answer small e02    4.01s  59 tokens
+  judge  v1   e02  small -> 'CORRECT'
+  answer small e03    2.81s  47 tokens
+  judge  v1   e03  small -> 'CORRECT'
+  answer small e04    3.27s  57 tokens
+  judge  v1   e04  small -> 'CORRECT'
+  answer small e05    2.27s  34 tokens
+  judge  v1   e05  small -> 'CORRECT'
+  answer small e06    4.08s  78 tokens
+  judge  v1   e06  small -> 'CORRECT'
+  answer small e07    3.34s  58 tokens
+  judge  v1   e07  small -> 'CORRECT'
+  answer small e08    4.09s  75 tokens
+  judge  v1   e08  small -> 'INCORRECT\n\nThe reference answer "'
+  answer small e09    1.66s  20 tokens
+  judge  v1   e09  small -> 'CORRECT'
+  answer small e10    1.94s  26 tokens
+  judge  v1   e10  small -> 'CORRECT'
+  answer small e11   11.06s  243 tokens
+  judge  v1   e11  small -> 'CORRECT'
+  answer small e12    3.32s  56 tokens
+  judge  v1   e12  small -> 'CORRECT'
+  answer small e13    2.17s  30 tokens
+  judge  v1   e13  small -> 'CORRECT'
+  answer small e14    3.75s  73 tokens
+  judge  v1   e14  small -> 'CORRECT'
+  answer small e15    1.35s  9 tokens
+  judge  v1   e15  small -> 'CORRECT'
+  answer small e16    1.31s  9 tokens
+  judge  v1   e16  small -> 'CORRECT'
+  answer small e17    1.08s  7 tokens
+  judge  v1   e17  small -> 'CORRECT'
+  answer small e18    1.00s  4 tokens
+  judge  v1   e18  small -> 'CORRECT'
+  answer small e19    2.38s  32 tokens
+  judge  v1   e19  small -> 'INCORRECT'
+  answer small e20    1.56s  13 tokens
+  judge  v1   e20  small -> 'CORRECT'
+  answer small h01    6.78s  138 tokens
+  judge  v1   h01  small -> 'CORRECT'
+  answer small h02    8.21s  163 tokens
+  judge  v1   h02  small -> 'CORRECT'
+  answer small h03    7.33s  146 tokens
+  judge  v1   h03  small -> 'INCORRECT\n\nThe reference answer and'
+  answer small h04   10.66s  209 tokens
+  judge  v1   h04  small -> 'INCORRECT. The reference answer provided'
+  answer small h05   17.66s  310 tokens
+  judge  v1   h05  small -> 'CORRECT'
+  answer small h06    9.89s  180 tokens
+  judge  v1   h06  small -> 'CORRECT'
+  answer small h07    9.82s  178 tokens
+  judge  v1   h07  small -> 'CORRECT'
+  answer small h08   11.43s  221 tokens
+  judge  v1   h08  small -> 'CORRECT'
+  answer small h09    7.39s  141 tokens
+  judge  v1   h09  small -> 'INCORRECT'
+  answer small h10    8.98s  174 tokens
+  judge  v1   h10  small -> 'CORRECT'
+  answer small h11    7.99s  161 tokens
+  judge  v1   h11  small -> 'INCORRECT\n\nThe model answer is'
+  answer small h12   12.90s  287 tokens
+  judge  v1   h12  small -> 'CORRECT'
+  answer small h13    4.74s  86 tokens
+  judge  v1   h13  small -> 'CORRECT'
+  answer small h14   10.86s  204 tokens
+  judge  v1   h14  small -> 'CORRECT'
+  answer small h15    8.35s  166 tokens
+  judge  v1   h15  small -> 'CORRECT'
+  answer small h16   17.66s  297 tokens
+  judge  v1   h16  small -> 'CORRECT'
+  answer small h17    5.72s  104 tokens
+  judge  v1   h17  small -> 'INCORRECT\n\nThe model answer contains'
+  answer small h18   13.16s  278 tokens
+  judge  v1   h18  small -> 'CORRECT'
+  answer small h19    5.58s  105 tokens
+  judge  v1   h19  small -> 'INCORRECT\n\nThe model answer contains'
+  answer small h20    7.12s  135 tokens
+  judge  v1   h20  small -> 'CORRECT'
+[big-only] judge v1: 0/40 already done
+  answer big   e01    6.67s  8 tokens
+  judge  v1   e01  big   -> 'CORRECT'
+  answer big   e02    8.11s  9 tokens
+  judge  v1   e02  big   -> 'CORRECT'
+  answer big   e03    7.48s  10 tokens
+  judge  v1   e03  big   -> 'CORRECT'
+  answer big   e04   10.13s  17 tokens
+  judge  v1   e04  big   -> 'CORRECT'
+  answer big   e05   11.11s  28 tokens
+  judge  v1   e05  big   -> 'CORRECT'
+  answer big   e06   11.69s  30 tokens
+  judge  v1   e06  big   -> 'CORRECT'
+  answer big   e07    7.88s  13 tokens
+  judge  v1   e07  big   -> 'CORRECT'
+  answer big   e08    7.11s  9 tokens
+  judge  v1   e08  big   -> 'CORRECT'
+  answer big   e09   10.89s  28 tokens
+  judge  v1   e09  big   -> 'CORRECT'
+  answer big   e10   11.27s  31 tokens
+  judge  v1   e10  big   -> 'CORRECT'
+  answer big   e11   10.90s  25 tokens
+  judge  v1   e11  big   -> 'CORRECT'
+  answer big   e12   13.02s  37 tokens
+  judge  v1   e12  big   -> 'CORRECT'
+  answer big   e13   11.77s  26 tokens
+  judge  v1   e13  big   -> 'CORRECT'
+  answer big   e14   10.88s  18 tokens
+  judge  v1   e14  big   -> 'CORRECT'
+  answer big   e15    9.45s  9 tokens
+  judge  v1   e15  big   -> 'CORRECT'
+  answer big   e16   13.31s  30 tokens
+  judge  v1   e16  big   -> 'CORRECT'
+  answer big   e17   13.36s  32 tokens
+  judge  v1   e17  big   -> 'CORRECT'
+  answer big   e18    9.19s  17 tokens
+  judge  v1   e18  big   -> 'CORRECT'
+  answer big   e19   13.91s  38 tokens
+  judge  v1   e19  big   -> 'INCORRECT\n\nThe model answer provided'
+  answer big   e20   18.82s  34 tokens
+  judge  v1   e20  big   -> 'CORRECT'
+  answer big   h01   29.58s  84 tokens
+  judge  v1   h01  big   -> 'INCORRECT.\n\nThe reference answer is'
+  answer big   h02   31.52s  90 tokens
+  judge  v1   h02  big   -> 'CORRECT'
+  answer big   h03   27.22s  93 tokens
+  judge  v1   h03  big   -> 'INCORRECT\n\nThe provided reference answer'
+  answer big   h04   23.93s  81 tokens
+  judge  v1   h04  big   -> 'CORRECT'
+  answer big   h05   18.52s  48 tokens
+  judge  v1   h05  big   -> 'CORRECT'
+  answer big   h06   25.19s  83 tokens
+  judge  v1   h06  big   -> 'CORRECT'
+  answer big   h07   27.10s  98 tokens
+  judge  v1   h07  big   -> 'CORRECT'
+  answer big   h08   23.77s  70 tokens
+  judge  v1   h08  big   -> 'CORRECT'
+  answer big   h09   16.44s  35 tokens
+  judge  v1   h09  big   -> 'INCORRECT\n\nThe reference answer and'
+  answer big   h10   23.80s  68 tokens
+  judge  v1   h10  big   -> 'CORRECT'
+  answer big   h11   26.82s  82 tokens
+  judge  v1   h11  big   -> 'INCORRECT\n\nThe reference answer and'
+  answer big   h12   17.17s  45 tokens
+  judge  v1   h12  big   -> 'CORRECT'
+  answer big   h13   17.40s  43 tokens
+  judge  v1   h13  big   -> 'CORRECT'
+  answer big   h14   34.26s  115 tokens
+  judge  v1   h14  big   -> 'CORRECT'
+  answer big   h15   24.05s  71 tokens
+  judge  v1   h15  big   -> 'CORRECT'
+  answer big   h16   23.73s  71 tokens
+  judge  v1   h16  big   -> 'CORRECT'
+  answer big   h17   21.06s  65 tokens
+  judge  v1   h17  big   -> 'CORRECT'
+  answer big   h18   20.02s  57 tokens
+  judge  v1   h18  big   -> 'CORRECT'
+  answer big   h19   15.06s  41 tokens
+  judge  v1   h19  big   -> 'CORRECT'
+  answer big   h20   22.49s  60 tokens
+  judge  v1   h20  big   -> 'CORRECT'
+[router-v1] judge v1: 0/40 already done
+  route  v1   e01    1.62s  -> HARD
+  route  v1   e02    1.57s  -> EASY
+  route  v1   e03    1.48s  -> HARD
+  route  v1   e04    1.72s  -> EASY
+  route  v1   e05    1.52s  -> HARD
+  route  v1   e06    1.68s  -> HARD
+  route  v1   e07    1.73s  -> HARD
+  route  v1   e08    1.63s  -> HARD
+  route  v1   e09    1.46s  -> EASY
+  route  v1   e10    1.38s  -> EASY
+  route  v1   e11    1.38s  -> HARD
+  route  v1   e12    1.51s  -> EASY
+  route  v1   e13    1.50s  -> EASY
+  route  v1   e14    1.31s  -> EASY
+  route  v1   e15    1.78s  -> HARD
+  route  v1   e16    1.88s  -> HARD
+  route  v1   e17    1.62s  -> HARD
+  route  v1   e18    1.67s  -> HARD
+  route  v1   e19    1.54s  -> HARD
+  route  v1   e20    1.70s  -> HARD
+  route  v1   h01    1.67s  -> HARD
+  route  v1   h02    2.03s  -> HARD
+  route  v1   h03    1.98s  -> HARD
+  route  v1   h04    1.76s  -> HARD
+  route  v1   h05    1.76s  -> HARD
+  route  v1   h06    1.70s  -> HARD
+  route  v1   h07    1.58s  -> HARD
+  route  v1   h08    1.81s  -> EASY
+  route  v1   h09    1.80s  -> EASY
+  route  v1   h10    1.68s  -> HARD
+  route  v1   h11    1.83s  -> EASY
+  route  v1   h12    1.65s  -> HARD
+  route  v1   h13    1.82s  -> EASY
+  route  v1   h14    1.79s  -> HARD
+  route  v1   h15    1.44s  -> HARD
+  route  v1   h16    1.64s  -> HARD
+  route  v1   h17    1.48s  -> HARD
+  route  v1   h18    1.49s  -> HARD
+  route  v1   h19    1.30s  -> HARD
+  route  v1   h20    1.66s  -> HARD
+real model calls this run: 200 (cached calls are free)
+small-only            accuracy 32/40  avg latency   6.32s  sent to big model 0%
+big-only              accuracy 35/40  avg latency  17.15s  sent to big model 100%
+router-v1             accuracy 35/40  avg latency  16.07s  sent to big model 72%
+oracle (upper bound)  accuracy 36/40  avg latency   7.35s  sent to big model 10%
+wrote reports\RESULTS_judge-v1.md
+exit 0 end 2026-11-20 23:28:09
